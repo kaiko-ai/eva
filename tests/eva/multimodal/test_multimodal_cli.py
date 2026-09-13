@@ -22,6 +22,7 @@ BATCH_SIZE = 2
         "configs/multimodal/pathology/online/multiple_choice/patch_camelyon.yaml",
         "configs/multimodal/pathology/offline/multiple_choice/patch_camelyon.yaml",
         "configs/multimodal/pathology/online/multiple_choice/path_mmu_atlas.yaml",
+        "configs/multimodal/radiology/online/multiple_choice/three_d_rad.yaml",
         "configs/multimodal/pathology/online/free_form/quilt_vqa.yaml",
         "configs/multimodal/pathology/offline/free_form/quilt_vqa.yaml",
     ],

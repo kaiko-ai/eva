@@ -109,6 +109,7 @@ nav:
     - Multimodal:
       - PatchCamelyon: datasets/patch_camelyon.md
       - PathMMU Atlas: datasets/path_mmu_atlas.md
+      - 3D-RAD: datasets/three_d_rad.md
       - QuiltVQA: datasets/quilt_vqa.md
   - Reference API:
     - reference/index.md
