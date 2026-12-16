@@ -51,7 +51,7 @@ class BreaKHis(vision.VisionDataset[tv_tensors.Image, torch.Tensor]):
     """Expected dataset lengths for the splits and complete dataset."""
 
     _default_magnifications = ["40X"]
-    """Default magnification to use for images in train/val datasets."""
+    """Default total magnification (4x microscope objective) for train/val datasets."""
 
     _license: str = "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)"
     """Dataset license."""
@@ -73,8 +73,11 @@ class BreaKHis(vision.VisionDataset[tv_tensors.Image, torch.Tensor]):
             root: Path to the root directory of the dataset. The dataset will
                 be downloaded and extracted here, if it does not already exist.
             split: Dataset split to use. If `None`, the entire dataset is used.
-            magnifications: A list of the WSI magnifications to select. By default
-                only 40X images are used.
+            magnifications: A list of BreaKHis total optical magnifications to select
+                (`"40X"`, `"100X"`, `"200X"`, `"400X"`), which correspond to 4x, 10x,
+                20x, and 40x microscope objectives (0.49, 0.20, 0.10, and 0.05 μm/px)
+                due to the 10x ocular eyepiece. By default only `"40X"` (4x objective)
+                images are used.
             download: Whether to download the data for the specified split.
                 Note that the download will be executed only by additionally
                 calling the :meth:`prepare_data` method and if the data does

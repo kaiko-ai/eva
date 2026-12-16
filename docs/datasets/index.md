@@ -11,7 +11,7 @@
 |------------------------------------|----------|-------------|------------------------|----------------------------|------------------|
 | [BACH](bach.md)                    | 400      | 2048x1536   | 20x (0.5)              | Classification (4 classes) | Breast           |
 | [BRACS](bracs.md)                  | 4539     | variable   | 40x (0.25)             | Classification (7 classes) | Breast           |
-| [BreakHis](breakhis.md)            | 1471     | 700x460    | 40x (0.25)             | Classification (4 classes) | Breast           |
+| [BreakHis](breakhis.md)            | 1471     | 700x460    | 4x (0.49) \*\*         | Classification (4 classes) | Breast           |
 | [CRC](crc.md)                      | 107,180  | 224x224     | 20x (0.5)              | Classification (9 classes) | Colorectal       |
 | [GleasonArvaniti](gleason_arvaniti.md)          | 22,752   | 750x750    | 40x (0.23)             | Classification (4 classes) | Prostate         |
 | [PatchCamelyon](patch_camelyon.md) | 327,680  | 96x96       | 10x (1.0) \*           | Classification (2 classes) | Breast           |
@@ -21,6 +21,7 @@
 | [CoNSeP](consep.md)                | 41       | 1000x1000   |  40x (0.25) \*         | Segmentation (8 classes)   | Colorectal Nuclear |
 
 \* Downsampled from 40x (0.25 μm/px) to increase the field of view.
+\*\* BreaKHis names its subsets by total optical magnification (objective × 10× ocular); the default `40X` subset corresponds to a 4x microscope objective (~0.49 μm/px), not a 40x WSI objective.
 
 #### Slide-level
 | Dataset                            | #Slides  | Slide Size                | Magnification (μm/px)  | Task                       | Cancer Type      |
